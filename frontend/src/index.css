@@ -1,0 +1,12 @@
+body{margin:0;font-family:'Inter',system-ui,Arial,sans-serif;background:#f8fafc;color:#0f172a}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-blue-100 to-purple-200 min-h-screen;
+}
+
+.dark body {
+  @apply bg-gray-900 text-white;
+}
